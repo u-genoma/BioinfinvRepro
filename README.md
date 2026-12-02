@@ -248,7 +248,7 @@ Trabajo individual:
 
 ### Unidad 4 Análisis de transcriptomas
 
-#### Sesión 4.1 Expresión diferencial
+#### [**Sesión 4.1 Expresión diferencial**](Unidad4/Sesion1/Tutorial_de_expresion_diferencial_en_R.md)
 
 * Microarreglos
 * Diseño experimental
