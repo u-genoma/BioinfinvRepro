@@ -17,6 +17,11 @@ Investigadora Docente, Insitituto de Ciencia de Datos, Universidad del Desarroll
 Programa de Genética Humana, ICBM, Facultad de Medicina, Universidad de Chile
 [https://orcid.org/0000-0002-2857-3615](https://orcid.org/0000-0002-2857-3615)
 
+**Pablo Villalobos, PhD.**
+Ingeniero en Bioinformática y Doctor en Bioquímica
+Instructor invitado en cursos de pregrado y postgrado en Bioinformática
+[https://www.linkedin.com/in/pablo-villalobos-96b51535/]
+
 INSTRUCTORES de versiones pasadas:
 
 **Dra. Alicia Mastretta Yanes, PhD.** (México)
@@ -227,11 +232,13 @@ Profesora: Constanza de la Fuente, Programa de Genética Humana, Facultad de Med
 #### [**Sesión 3.1: Análisis de secuencias**](Unidad3/Sesion1/README.md)
 
 * Alineamiento contra un genoma de referencia
-* Llamado de variantes
 
-Trabajo individual:
+* Llamado de variantes
+  [Láminas de la clase](Alineamiento_y_llamado_NGS-RAV-2026.pdf)
+  Trabajo individual:
 
 * Predicción funcional de variantes
+
 * Interpretación y anotación de variantes
 
 #### [**Sesión 3.2: Genómica del cáncer**](Unidad3/Sesion2/README.md)
@@ -239,20 +246,22 @@ Trabajo individual:
 * Llamado de mutaciones somáticas
 * Aplicaciones para la precisión del diagnóstico
 
-#### Sesión 3.3 - Dinámica molecular
+#### [Sesión 3.3 - Dinámica molecular**](Unidad3/Sesion3/Prediccion_complejos_Proteina_Ligado.md)
 
 * Bases físicas
 * Alpha folding
 * docking molecuar
 * software
+  [Láminas de la clase](Unidad3/Sesion3/Sesion 3.3 pred_proteinalig.pdf)
 
-### Unidad 4 Análisis de transcriptomas
+### [Unidad 4 Análisis de transcriptomas](Unidad4/Analisis_de_Transcriptomas.md)
 
 #### [**Sesión 4.1 Expresión diferencial**](Unidad4/Sesion1/Tutorial_de_expresion_diferencial_en_R.md)
 
 * Microarreglos
 * Diseño experimental
 * Análisis de expresión diferencial
+  [Láminas de la clase](Unidad4/Sesion1/Sesion1_Expresion_diferencial.pdf)
 
 #### Sesión 4.2 Análisis funcional
 
