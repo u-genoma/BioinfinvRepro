@@ -234,7 +234,8 @@ Profesora: Constanza de la Fuente, Programa de Genética Humana, Facultad de Med
 * Alineamiento contra un genoma de referencia
 
 * Llamado de variantes
-  [Láminas de la clase](Alineamiento_y_llamado_NGS-RAV-2026.pdf)
+
+* [Láminas de la clase](Alineamiento_y_llamado_NGS-RAV-2026.pdf)
   Trabajo individual:
 
 * Predicción funcional de variantes
@@ -252,8 +253,7 @@ Profesora: Constanza de la Fuente, Programa de Genética Humana, Facultad de Med
 * Alpha folding
 * docking molecular
 * software
-
-[Láminas de la clase]("Unidad3/Sesion3/Sesion 3.3 pred_proteinalig.pdf")
+* [Láminas de la clase](Unidad3/Sesion3/Sesion_3.3_pred_proteinalig.pdf)
 
 ### [Unidad 4 Análisis de transcriptomas](Unidad4/Analisis_de_Transcriptomas.md)
 
