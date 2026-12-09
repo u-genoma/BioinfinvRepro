@@ -246,13 +246,14 @@ Profesora: Constanza de la Fuente, Programa de Genética Humana, Facultad de Med
 * Llamado de mutaciones somáticas
 * Aplicaciones para la precisión del diagnóstico
 
-#### [Sesión 3.3 - Dinámica molecular**](Unidad3/Sesion3/Prediccion_complejos_Proteina_Ligado.md)
+#### [**Sesión 3.3 - Dinámica molecular**](Unidad3/Sesion3/Prediccion_complejos_Proteina_Ligado.md)
 
 * Bases físicas
 * Alpha folding
 * docking molecular
 * software
-  [Láminas de la clase](Unidad3/Sesion3/Sesion 3.3 pred_proteinalig.pdf)
+
+[Láminas de la clase]("Unidad3/Sesion3/Sesion 3.3 pred_proteinalig.pdf")
 
 ### [Unidad 4 Análisis de transcriptomas](Unidad4/Analisis_de_Transcriptomas.md)
 
