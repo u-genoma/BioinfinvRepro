@@ -250,7 +250,7 @@ Profesora: Constanza de la Fuente, Programa de Genética Humana, Facultad de Med
 
 * Bases físicas
 * Alpha folding
-* docking molecuar
+* docking molecular
 * software
   [Láminas de la clase](Unidad3/Sesion3/Sesion 3.3 pred_proteinalig.pdf)
 
@@ -268,7 +268,7 @@ Profesora: Constanza de la Fuente, Programa de Genética Humana, Facultad de Med
 * Clustering
 * Enriquecimiento funcional
   [Láminas de la clase](Unidad4/Sesion2/Sesion2_Analisis_funcional_RAV_2025.pdf)
-  
+
 #### Sesión 4.3 RNA-seq
 
 * Generación de datos RNAseq
