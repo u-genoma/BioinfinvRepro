@@ -263,11 +263,12 @@ Profesora: Constanza de la Fuente, Programa de Genética Humana, Facultad de Med
 * Análisis de expresión diferencial
   [Láminas de la clase](Unidad4/Sesion1/Sesion1_Expresion_diferencial.pdf)
 
-#### Sesión 4.2 Análisis funcional
+#### [**Sesión 4.2 Análisis funcional**](Unidad4/Sesion2/Tutorial_Analisis_de_clustering.md)
 
 * Clustering
 * Enriquecimiento funcional
-
+  [Láminas de la clase](Unidad4/Sesion2/Sesion2_Analisis_funcional_RAV_2025.pdf)
+  
 #### Sesión 4.3 RNA-seq
 
 * Generación de datos RNAseq
