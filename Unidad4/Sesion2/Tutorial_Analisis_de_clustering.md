@@ -125,7 +125,7 @@ ILMN_3033922  1891.1571  1859.8280  1949.1789 1739.1569           4
 ILMN_3092673  7479.2309  8047.4719  8237.6955 7479.2309           2
 ```
 
-¿Haría algún procesamiento adicional a los datos de expresión para que el clustering sea óptimo? ¿Podría la distribución de los afectar las estimación de promedios, los que son importantes para los métodos paramétricos como k-means? Si este fuera el caso, ¿qué podría realizar para solucionarlo?
+¿Haría algún procesamiento adicional a los datos de expresión para que el clustering sea óptimo? ¿Podría la distribución de los datos afectar las estimaciones de promedios, los que son importantes para los métodos paramétricos como k-means? Si este fuera el caso, ¿qué podría realizar para solucionarlo?
 
 ### Calcule los promedios de expresión por cluster
 

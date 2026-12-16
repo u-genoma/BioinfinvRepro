@@ -237,9 +237,6 @@ Profesora: Constanza de la Fuente, Programa de Genética Humana, Facultad de Med
 
 * [Láminas de la clase](Alineamiento_y_llamado_NGS-RAV-2026.pdf)
   
-  
-  
-  
   Trabajo individual:
 
 * Predicción funcional de variantes
@@ -274,8 +271,9 @@ Profesora: Constanza de la Fuente, Programa de Genética Humana, Facultad de Med
 * Enriquecimiento funcional
 * [Láminas de la clase](Unidad4/Sesion2/Sesion2_Analisis_funcional_RAV_2025.pdf)
 
-#### Sesión 4.3 RNA-seq
+#### [**Sesión 4.3 RNA-seq**](Unidad4/Sesion3/Tutorial_RNAseq.md)
 
 * Generación de datos RNAseq
 * Modelamiento de datos
-* Softwarels
+* Softwares
+* [Láminas de la clase](Unidad4/Sesion3/Sesion3_RNAseq.pdf)
